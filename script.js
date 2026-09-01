@@ -1,0 +1,2 @@
+function toggleMenu(){document.getElementById("navLinks").classList.toggle("show");}
+function submitForm(e){e.preventDefault();alert("Thank you! Your message has been submitted.");e.target.reset();return false;}

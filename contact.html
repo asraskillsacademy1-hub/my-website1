@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glass Academy | Contact</title><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="orb orb-one"></div><div class="orb orb-two"></div><div class="orb orb-three"></div>
+  <header class="glass nav">
+    <a class="logo" href="index.html">Glass<span>Academy</span></a>
+    <button class="menu" onclick="toggleMenu()">☰</button>
+    <nav id="navLinks"><a href="index.html">Home</a><a href="courses.html">Courses</a><a href="about.html">About</a><a class="active" href="contact.html">Contact</a></nav>
+  </header>
+  <main class="page">
+    <section class="glass form-card">
+      <div class="eyebrow">CONTACT</div><h1>Let's get started.</h1><p>Send a message and we'll get back to you.</p>
+      <form onsubmit="return submitForm(event)">
+        <input type="text" placeholder="Your name" required>
+        <input type="email" placeholder="Email address" required>
+        <select required><option value="">Choose a program</option><option>Academics</option><option>Computer Course</option><option>Spoken English</option></select>
+        <textarea placeholder="Your message" rows="5" required></textarea>
+        <button class="btn primary" type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
